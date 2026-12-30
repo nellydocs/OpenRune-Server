@@ -299,5 +299,5 @@ private var Npc.eggsNext by boolVarn(KephriVarns.EGGS_NEXT)
 
 internal class KephriHitpointsFloor : NpcHitpointsFloorHook {
     override fun floor(npc: Npc, hit: Hit): Int =
-        if (npc.visType.internalName == KephriNpcs.WEAK) npc.hitpoints else 0
+        if (npc.visType.gameval == KephriNpcs.WEAK) npc.hitpoints else 0
 }
